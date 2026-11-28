@@ -109,7 +109,7 @@ export const BRANCHES = [
        "MedLedger"
       ],
       "caption": "SQL",
-      "glyph": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"3\"/><path d=\"M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6\"/><path d=\"M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3\"/>"
+      "glyph": "<ellipse cx=\"12\" cy=\"5.5\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.500v-13\"/><path d=\"M4 12c0 1.4 3.6 2.500 8 2.5s8-1.1 8-2.500\"/>"
      },
      {
       "name": "HTML / CSS",
@@ -166,14 +166,14 @@ export const BRANCHES = [
        "SkyBrief (Open-Meteo)",
        "Prem Predictor"
       ],
-      "glyph": "<path d=\"M4 8h14M14 4l4 4-4 4\"/><path d=\"M20 16H6M10 12l-4 4 4 4\"/>"
+      "glyph": "<path d=\"M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4\"/>"
      },
      {
       "name": "WebSockets",
       "used": [
        "Thaalam"
       ],
-      "glyph": "<path d=\"M3 12h18\"/><path d=\"M7 8l-4 4 4 4\"/><path d=\"M17 8l4 4-4 4\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\" fill=\"currentColor\"/>"
+      "glyph": "<path d=\"M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4\"/>"
      }
     ]
    },
@@ -230,7 +230,7 @@ export const BRANCHES = [
        "Thaalam",
        "Mis-Communication-Nater"
       ],
-      "glyph": "<path d=\"M4 5h16v11h-9l-4 4v-4H4z\"/><circle cx=\"9\" cy=\"10.5\" r=\"1\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"10.5\" r=\"1\" fill=\"currentColor\"/><circle cx=\"15\" cy=\"10.5\" r=\"1\" fill=\"currentColor\"/>",
+      "glyph": "<path d=\"M4 4h16v12h-9.5L6 20.500V16H4z\"/><circle cx=\"8\" cy=\"10\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"10\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"10\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>",
       "includes": [
        "Llama",
        "Gemma 3n",
@@ -249,20 +249,20 @@ export const BRANCHES = [
        "Gemini Context Monitor"
       ],
       "caption": "Context window",
-      "glyph": "<path d=\"M8 4H5v16h3M16 4h3v16h-3\"/><path d=\"M9 9h6M9 12h6M9 15h4\"/>"
+      "glyph": "<path d=\"M5 3.500h14M5 20.500h14\"/><rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M7 12h10\"/>"
      },
      {
       "name": "Structured output",
       "used": [
        "Disk Declutter"
       ],
-      "glyph": "<path d=\"M8 4C5.5 4 6.5 8.5 4 12c2.5 3.5 1.5 8 4 8M16 4c2.5 0 1.5 4.5 4 8-2.5 3.5-1.5 8-4 8\"/><path d=\"M10 9.5h4M10 12.5h4M10 15.5h2.5\"/>",
+      "glyph": "<path d=\"M8 4C5 4 7 10 4 12c3 2 1 8 4 8M16 4c3 0 1 6 4 8-3 2-1 8-4 8\"/><path d=\"M10 9.500h4M10 14.500h4\"/>",
       "learning": true
      },
      {
       "name": "Orchestration",
       "used": [],
-      "glyph": "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2\"/><circle cx=\"12\" cy=\"19\" r=\"2\"/><circle cx=\"19\" cy=\"19\" r=\"2\"/><path d=\"M12 7.5V17M12 12H5v5M12 12h7v5\"/>",
+      "glyph": "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><path d=\"M12 7.500V17M5 17v-5h14v5\"/><circle cx=\"5\" cy=\"19\" r=\"2\"/><circle cx=\"12\" cy=\"19\" r=\"2\"/><circle cx=\"19\" cy=\"19\" r=\"2\"/>",
       "learning": true
      }
     ]
@@ -284,7 +284,7 @@ export const BRANCHES = [
        "Vaccine Dispatch"
       ],
       "caption": "Data viz",
-      "glyph": "<path d=\"M4 4v16h16\"/><path d=\"M8 15l3-4 3 2 4-6\"/>",
+      "glyph": "<path d=\"M10 5a8 8 0 1 0 9 9h-9z\"/><path d=\"M14 3a7 7 0 0 1 7 7h-7z\"/>",
       "includes": [
        "Chart.js",
        "Matplotlib"
@@ -337,7 +337,7 @@ export const BRANCHES = [
       "used": [
        "Prem Predictor"
       ],
-      "glyph": "<path d=\"M7 20V6M3.5 9.5L7 6l3.5 3.5\"/><path d=\"M17 4v14M13.5 14.5L17 18l3.5-3.5\"/>",
+      "glyph": "<path d=\"M3 20h18M4 20v-7h5M15 20v-5h5v5M9 20V5h6v15\"/>",
       "learning": true
      },
      {
@@ -345,7 +345,7 @@ export const BRANCHES = [
       "used": [
        "Prem Predictor"
       ],
-      "glyph": "<path d=\"M3 20h18\"/><path d=\"M6 20v-6M10 20V7M14 20v-9M18 20v-4\"/>",
+      "glyph": "<path d=\"M3 20h18\"/><path d=\"M3 17c3 0 3-12 6.500-12S12.500 11 15 14s3.500 3 6 3\"/>",
       "learning": true
      },
      {
@@ -354,7 +354,7 @@ export const BRANCHES = [
        "Prem Predictor"
       ],
       "caption": "Backtesting",
-      "glyph": "<path d=\"M3 12h18M18 9l3 3-3 3\"/><rect x=\"5\" y=\"7\" width=\"7\" height=\"10\" rx=\"1.5\"/><path d=\"M15 9.5v5\"/>",
+      "glyph": "<path d=\"M4 12a8 8 0 1 0 2.500-5.800M4 3.500V8h4.500\"/><path d=\"M12 8v4.500l3 2\"/>",
       "learning": true
      }
     ]
@@ -401,19 +401,19 @@ export const BRANCHES = [
      {
       "name": "Nmap",
       "used": [],
-      "glyph": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 12l6-6\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>"
+      "glyph": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 12l6.400-6.400\"/><circle cx=\"12\" cy=\"12\" r=\"1.8\" fill=\"currentColor\" stroke=\"none\"/>"
      },
      {
       "name": "tcpdump",
       "used": [
        "Virtual SOC Lab"
       ],
-      "glyph": "<path d=\"M4 7h10M4 12h7M4 17h10\"/><circle cx=\"17\" cy=\"14\" r=\"3.5\"/><path d=\"M19.5 16.5L22 19\"/>"
+      "glyph": "<circle cx=\"10\" cy=\"10\" r=\"7.5\"/><path d=\"M15.500 15.500L21 21\"/><path d=\"M5.500 10H8l1.500-3 2 6 1.500-3h1.500\"/>"
      },
      {
       "name": "Gobuster",
       "used": [],
-      "glyph": "<path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M13.5 10l-3 6\"/>"
+      "glyph": "<path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M13.500 10.500l-3 6\"/>"
      },
      {
       "name": "Web scanning",
@@ -443,7 +443,7 @@ export const BRANCHES = [
      {
       "name": "SQLMap",
       "used": [],
-      "glyph": "<path d=\"M20 4l-4 4\"/><path d=\"M15 3l6 6\"/><path d=\"M15 7l-8 8-1 4 4-1 8-8\"/><path d=\"M5 19l-2 2\"/>"
+      "glyph": "<path d=\"M18 2l4 4M20 4l-3.500 3.500M13 4l7 7M15 6l-9 9v3h3l9-9M6 18l-3.500 3.500M10 11l2.500 2.500\"/>"
      }
     ]
    },
@@ -453,13 +453,13 @@ export const BRANCHES = [
      {
       "name": "Hydra",
       "used": [],
-      "glyph": "<path d=\"M12 21v-5\"/><path d=\"M12 16c0-4-6-3-6-9\"/><path d=\"M12 16V6\"/><path d=\"M12 16c0-4 6-3 6-9\"/><path d=\"M4 7h4L6 3z\" fill=\"currentColor\"/><path d=\"M10 6h4l-2-4z\" fill=\"currentColor\"/><path d=\"M16 7h4l-2-4z\" fill=\"currentColor\"/>"
+      "glyph": "<path d=\"M7 22c0-2.500 2-4 5-4s5 1.500 5 4z\" fill=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M12 18c0-3-2.500-4-2.500-7.500 0-3 .5-4.500 2.500-5.500M9 19.500c-1.500-2-4.500-1.500-4.500-4.500V14M15 19.500c1.500-2 4.500-1.500 4.500-4.500V14\"/><path d=\"M10 3.500c2-2.500 5.500-2 7.500-.500L14 5l3.500 2c-2 1.500-5.500 1.500-7.500-.500z\" fill=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M6.500 12c-1.500-2-3.500-1.500-5.500 0l3 1.500-2.500 2c1.500 1 3.5.7 5-.8z\" fill=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M17.500 12c1.500-2 3.500-1.500 5.500 0l-3 1.500 2.500 2c-1.500 1-3.5.7-5-.8z\" fill=\"currentColor\" stroke-width=\"1.2\"/>"
      },
      {
       "name": "John the Ripper",
       "used": [],
       "caption": "John",
-      "glyph": "<circle cx=\"8\" cy=\"12\" r=\"4\"/><path d=\"M12 12h9M18 12v3M21 12v2\"/>"
+      "glyph": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 7.800-1.200M12 15v2\"/>"
      },
      {
       "name": "Hashcat",
@@ -486,7 +486,7 @@ export const BRANCHES = [
       "name": "Steganography",
       "caption": "Stego",
       "used": [],
-      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 15l5-4 5 4\"/><rect x=\"14\" y=\"8\" width=\"5\" height=\"4\" rx=\"1\"/>",
+      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 16l5-5 7 9\"/><circle cx=\"14\" cy=\"8.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.5\" cy=\"8.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.5\" cy=\"12\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>",
       "includes": [
        "Steghide",
        "Stegseek"
@@ -500,12 +500,12 @@ export const BRANCHES = [
      {
       "name": "MobSF",
       "used": [],
-      "glyph": "<rect x=\"6\" y=\"2.5\" width=\"12\" height=\"19\" rx=\"2.5\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 8v1.5M12 14.5V16M8 12h1.5M14.5 12H16\"/>"
+      "glyph": "<rect x=\"6\" y=\"2.5\" width=\"12\" height=\"19\" rx=\"2.5\"/><path d=\"M3 12h18M10 6h4M10 18h4\"/>"
      },
      {
       "name": "Frida",
       "used": [],
-      "glyph": "<circle cx=\"12\" cy=\"4.5\" r=\"1.8\"/><path d=\"M12 6.3V16a5 5 0 0 1-9.5 2.2\"/><path d=\"M2.5 18.2l-.2-3.7M2.5 18.2l3.4-1.2\"/>"
+      "glyph": "<circle cx=\"15\" cy=\"4.5\" r=\"2\"/><path d=\"M15 6.500v9a4.500 4.500 0 0 1-9 0V12l3.500 3.500\"/>"
      },
      {
       "name": "JADX",
@@ -571,14 +571,14 @@ export const BRANCHES = [
       "used": [
        "Virtual SOC Lab"
       ],
-      "glyph": "<path d=\"M3 12h5M16 12h2M18 9l3 3-3 3\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"12\" rx=\"2\"/>"
+      "glyph": "<path d=\"M2 12h5M17 12h5M19 9l3 3-3 3\"/><path d=\"M12 5l4.500 7-4.500 7-4.500-7z\"/>"
      },
      {
       "name": "Zenarmor",
       "used": [
        "Virtual SOC Lab"
       ],
-      "glyph": "<path d=\"M12 3l7 3v5c0 4.5-3 7.7-7 10-4-2.3-7-5.5-7-10V6z\"/><path d=\"M9 9.5h6M9 12.5h6\"/>",
+      "glyph": "<path d=\"M12 3l8 3v5c0 4.8-3.200 8.2-8 10-4.8-1.800-8-5.200-8-10V6z\"/><path d=\"M12 7.500l4 1.500v2.500c0 2.400-1.600 4.100-4 5.200-2.400-1.100-4-2.800-4-5.200V9z\"/>",
       "learning": true
      }
     ]
@@ -668,7 +668,7 @@ export const BRANCHES = [
        "RedTeam Academy"
       ],
       "caption": "Web app security",
-      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18\"/><rect x=\"9.5\" y=\"12\" width=\"5\" height=\"4.5\" rx=\"1\"/><path d=\"M10.5 12v-.8a1.5 1.5 0 0 1 3 0v.8\"/>",
+      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18\"/><rect x=\"9\" y=\"13.5\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M10.500 13.500V13a1.500 1.500 0 0 1 3 0v.500\"/>",
       "learning": true
      },
      {
@@ -677,7 +677,7 @@ export const BRANCHES = [
        "Cyberdome internship",
        "Virtual SOC Lab"
       ],
-      "glyph": "<circle cx=\"5\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"12\" cy=\"19\" r=\"2\"/><path d=\"M7 6h10M6 8l5 9M18 8l-5 9\"/>",
+      "glyph": "<rect x=\"8\" y=\"7.5\" width=\"8\" height=\"6\" rx=\"1.5\"/><path d=\"M10 7.500V5.500a2 2 0 0 1 4 0v2M12 13.500V19M5 19v-3h14v3\"/><circle cx=\"5\" cy=\"20\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"20\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19\" cy=\"20\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>",
       "learning": true
      },
      {
@@ -711,7 +711,7 @@ export const BRANCHES = [
        "Prem Predictor",
        "PoolDetect AI"
       ],
-      "glyph": "<circle cx=\"5\" cy=\"7\" r=\"2\"/><circle cx=\"5\" cy=\"17\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"12\" r=\"2\"/><path d=\"M7 7l3.2 4M7 17l3.2-4M14 12h3\"/>",
+      "glyph": "<circle cx=\"5\" cy=\"6\" r=\"2\"/><circle cx=\"5\" cy=\"18\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M6.500 7.500l3.500 2.800M6.500 16.500l3.500-2.800M14 10.300l3.500-2.800M14 13.700l3.500 2.800\"/>",
       "learning": true
      },
      {
@@ -721,7 +721,7 @@ export const BRANCHES = [
        "Vaccine Dispatch Tracker",
        "Prem Predictor"
       ],
-      "glyph": "<path d=\"M4 20v-7M9 20V9M14 20v-5\"/><circle cx=\"16\" cy=\"9\" r=\"4\"/><path d=\"M19 12l2.5 2.5\"/>",
+      "glyph": "<circle cx=\"10\" cy=\"10\" r=\"7.5\"/><path d=\"M15.500 15.500L21 21\"/><path d=\"M7 13v-3M10 13V7M13 13V9\"/>",
       "learning": true
      }
     ]
@@ -736,7 +736,7 @@ export const BRANCHES = [
        "ESP32 Marauder",
        "Mis-Communication-Nater"
       ],
-      "glyph": "<rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.5\"/><path d=\"M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4\"/>",
+      "glyph": "<rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\"0.5\"/><path d=\"M9.500 3v3M14.500 3v3M9.500 18v3M14.500 18v3M3 9.500h3M3 14.500h3M18 9.500h3M18 14.500h3\"/>",
       "learning": true
      },
      {
@@ -747,7 +747,7 @@ export const BRANCHES = [
        "Calm Cockpit",
        "Student Marks Tracker"
       ],
-      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M3 8h18M8 20h8M12 17v3\"/>",
+      "glyph": "<path d=\"M12 3l9 4.500-9 4.500-9-4.500zM3 12l9 4.500 9-4.500M3 16.500L12 21l9-4.500\"/>",
       "learning": true
      },
      {
@@ -756,7 +756,7 @@ export const BRANCHES = [
        "Mend Your Heart",
        "Pong Game"
       ],
-      "glyph": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"10\" rx=\"5\"/><path d=\"M8 11v4M6 13h4\"/><circle cx=\"15.5\" cy=\"12\" r=\"1\"/><circle cx=\"17.5\" cy=\"14.5\" r=\"1\"/>",
+      "glyph": "<rect x=\"2.5\" y=\"7\" width=\"19\" height=\"11\" rx=\"5.5\"/><path d=\"M8 10.500v4M6 12.500h4\"/><circle cx=\"15\" cy=\"11.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.5\" cy=\"14\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>",
       "learning": true
      },
      {
@@ -781,7 +781,7 @@ export const BRANCHES = [
        "Virtual SOC Lab"
       ],
       "caption": "Intrusion detection",
-      "glyph": "<path d=\"M12 3l7 3v5c0 4.5-3 7.7-7 10-4-2.3-7-5.5-7-10V6z\"/><path d=\"M12 8.5v4M12 15.5v.5\"/>",
+      "glyph": "<path d=\"M7 17v-5a5 5 0 0 1 10 0v5M4 17h16v4H4zM12 2v2M4 5l1.500 1.500M20 5l-1.500 1.500\"/>",
       "learning": true
      },
      {
@@ -790,7 +790,7 @@ export const BRANCHES = [
        "Virtual SOC Lab"
       ],
       "caption": "SIEM + logs",
-      "glyph": "<rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"2\"/><path d=\"M8 8h8M8 12h5M8 16h7\"/>",
+      "glyph": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"7\" cy=\"8.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"7\" cy=\"12\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"7\" cy=\"15.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M11 8.500h6M11 12h4M11 15.500h6\"/>",
       "learning": true
      },
      {
