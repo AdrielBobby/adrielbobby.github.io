@@ -1,16 +1,12 @@
 {
- "total": 517,
- "activeDays": 104,
+ "total": 515,
+ "activeDays": 107,
  "longestStreak": 14,
  "busiestWeek": {
   "start": "2026-11-15",
-  "count": 75
+  "count": 76
  },
  "weeks": [
-  {
-   "start": "2025-11-16",
-   "count": 9
-  },
   {
    "start": "2025-11-23",
    "count": 0
@@ -217,8 +213,12 @@
   },
   {
    "start": "2026-11-15",
-   "count": 75
+   "count": 76
+  },
+  {
+   "start": "2026-11-22",
+   "count": 6
   }
  ],
- "updated": "2026-11-21"
+ "updated": "2026-11-28"
 }

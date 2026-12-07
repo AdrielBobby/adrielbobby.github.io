@@ -55,7 +55,6 @@ export const BRANCHES = [
        "Thaalam",
        "PoolDetect",
        "Vaccine Dispatch",
-       "Gemini Context Monitor",
        "Disk Declutter",
        "Prem Predictor"
       ],
@@ -245,8 +244,7 @@ export const BRANCHES = [
      {
       "name": "Context-window management",
       "used": [
-       "Thangan",
-       "Gemini Context Monitor"
+       "Thangan"
       ],
       "caption": "Context window",
       "glyph": "<path d=\"M5 3.500h14M5 20.500h14\"/><rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M7 12h10\"/>"
@@ -763,7 +761,6 @@ export const BRANCHES = [
       "name": "Desktop + CLI apps",
       "used": [
        "Disk Declutter",
-       "Gemini Context Monitor",
        "Vaccine Dispatch Tracker"
       ],
       "caption": "Desktop + CLI",
