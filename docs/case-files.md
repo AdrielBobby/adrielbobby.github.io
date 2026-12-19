@@ -37,6 +37,8 @@ Single user, tuned for one person. The first version is a single page; the multi
 **Not written:** a "hardest part" section. Adriel said nothing was especially annoying, so there is nothing to invent.
 
 ## 03 MedLedger
+Moved to the Other projects tile (no longer a case file).
+
 **One line:** A DBMS class microproject that grew into a full pharmacy stock system: batch-by-batch stock, sales that always use the earliest-expiring batch first, and a database that refuses to sell expired or missing stock.
 
 **File card**
@@ -111,3 +113,23 @@ The read-only design was the other decision made early.
 **Honest limits (must stay on the page)**
 - Discord is the transport, so replies that contain grades or notes pass through Discord's servers. The terminal app is fully local; Discord is used only when working remotely (decision D-035). So "my data never leaves my machine" is true for the terminal and the model, not for the Discord bot's replies.
 - No per-user allowlist in the bot (D-033).
+
+## 05 Bharat Gas Dashboard (added 19 Dec 2026, placed 3rd of four in the strip)
+Private repo: writing only, no repo link, marked in progress. Facts come from the project's README, VALIDATION.md, `docs/UAT-REPORT.md`, git history and a run of its test suite; screenshots were taken from a local demo-mode run with synthetic data. Anything marked ❓ needs Adriel.
+
+**One line:** Stock, vehicle trips and staff sales for a gas agency, made for people who are not comfortable with software.
+
+**Facts used**
+- Brief (Adriel's client notes, checked against the code): one dashboard, must be simple; roles and sub-users; product codes tracked full, empty and defective; vehicle capacity; stock in transit; staff sales and performance.
+- Built: assign → accept → send → return, reserved stock, undo with a reason, roles as permission lists, driver-only accounts.
+- History: V2 (Oct 2026, approvals, audit hardening) → rebuilt around one-form workflows (26 Nov) → Oracle (29 Nov) → Aaron George's Oracle deployment preparation, CI, rehearsed stock import and cutover work (4-9 Dec) → driver flow and UAT fixes by Adriel (14 Dec).
+- UAT (docs/UAT-REPORT.md, 11 Dec): 87 identified, 72 run, 71 passed, 1 failed (D1, fixed in PR #6); full-day stock reconciliation with zero difference.
+- Tests run on 19 Dec: 12 Oracle-backed API tests and 10 safety tests pass (22). `test:http` needs a built frontend and was not counted.
+
+**Left out on purpose:** a "hardest part" (Adriel hasn't said), any "built it all myself" claim (wording rule).
+
+**Honest limits (kept on the page):** runs on test data, real cutover pending; cylinder photos and the cashier note-counting tool from the original brief are not in this version; phone layouts not checked on a real handset in the UAT.
+
+Credit (from git history: Aaron wrote the first frontend, the early driver load-acceptance work and the Render deployment; Adriel committed the initial zip import, the Oct hardening audit and handoff docs, the 26 Nov rebuild, the Oracle move, dark mode, and the 14 Dec driver flow; Aaron then prepared Oracle deployment, CI, the stock-import rehearsal and cutover): the page says Aaron started the codebase and later prepared the Oracle deployment, CI and reviewed cutover; Adriel was in charge of the backend and API (hardening, the simple rebuild, the Oracle move, the driver flow, testing). Per Adriel, Aaron did the client talking.
+
+❓ Adriel to confirm: showing the Bharat Gas wordmark in the screenshots; the "Status" wording.

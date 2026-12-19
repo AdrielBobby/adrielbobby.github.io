@@ -120,52 +120,72 @@ export const caseFiles = {
     ],
   },
 
-  medledger: {
-    stamp: 'DBMS microproject',
-    status: 'Complete',
-    sub: 'A DBMS class microproject that grew into a full pharmacy stock system: batch-by-batch stock, earliest-expiring batch first, and a database that refuses to sell expired or missing stock.',
-    lead: pics.medOverview,
+  'bharat-gas': {
+    stamp: 'Client project',
+    status: 'In progress',
+    sub: 'Stock, vehicle trips and staff sales for a gas agency, made for people who are not comfortable with software. Every cylinder that goes out has to come back, or be explained.',
+    lead: pics.gasOverview,
     card: [
-      ['Status', 'Complete'],
-      ['Context', 'DBMS microproject (college coursework)'],
+      ['Status', 'In progress: running on test data, real cutover still to do'],
+      ['Built for', 'A Bharat Gas agency'],
+      ['Team', 'Two of us: me and Aaron George, who dealt with the client and started the codebase'],
+      ['My part', 'The backend and API: hardening, the simple rebuild, the move to Oracle, the driver flow, testing'],
     ],
-    stack: ['Oracle Database 23ai', 'Docker', 'Node.js', 'Express', 'React', 'TypeScript', 'Vite'],
+    stack: ['TypeScript', 'Node.js', 'Express', 'React', 'Vite', 'Oracle Database 23ai', 'Docker', 'Render'],
     outcome: {
-      title: 'The database enforces the rules itself.',
-      stats: [['10', 'normalised tables, to 3NF'], ['4', 'reporting views'], ['4', 'triggers, plus a stored procedure and a function']],
-      paras: ['Concurrency is handled with SELECT … FOR UPDATE while stock is being allocated.'],
+      title: 'Every cylinder accounted for.',
+      stats: [['87', 'scenarios in a written test of the live site'], ['71 of 72', 'of the ones run passed'], ['0', 'difference between expected and actual stock after a full test day']],
+      paras: ['The verdict on that test was ready with minor issues: no critical or high defect. The one failure was a number box that quietly turned 1.5 into 15, and it was fixed in the next release.'],
     },
     problem: {
-      title: 'Sell the right batch, every time.',
-      paras: ['A pharmacy has to sell the batch that expires first, never sell expired stock, and never sell stock it doesn’t have. The aim was a database that enforces those rules itself, not an app that merely hopes to.'],
+      title: 'The data lived in different bits.',
+      paras: [
+        'A gas agency receives full cylinders from the company’s plant and sends empties back. Some are sold at the counter, some go out on vehicles to homes and shops, and some come back defective. The agency’s records were kept in separate places, and the question at the end of the day, where is every cylinder, was hard to answer.',
+        'The client wanted one dashboard that brings it all together, and one condition kept coming back in the brief: it must be simple. The people using it are godown staff, drivers and accounts staff, and they are not comfortable with software.',
+      ],
     },
     built: {
-      title: 'Batches in, FEFO out.',
-      paras: ['Receives supplier stock batch by batch. Records each sale with FEFO (first expired, first out). Blocks expired or insufficient stock. Tracks expiry risk. Purchase and sale history can’t be edited through the normal UI, so there is an audit trail.'],
+      title: 'One form for each thing that happens.',
+      paras: [
+        'Stock is tracked per product code as full, empty and defective, in the godown, in the shop and in transit on vehicles. The home screen shows all of it, plus what is reserved for loads that have not left yet, and today’s totals. Each daily event has one short form: assigning a load, a vehicle return, a shop sale, a plant truck, a stock transfer, a stock correction.',
+        'A load goes through three steps. Each one changes the stock in exactly one way.',
+      ],
+      flow: [
+        ['Assign', 'Pick the vehicle, the driver, where the cylinders come from and how many of each. The stock is set aside straight away, and the vehicle’s capacity is respected.'],
+        ['Accept and go', 'The driver accepts or rejects on their own login; if they have no account, the office records it with a note and its own name. Accepting sends the vehicle: the cylinders move from the godown to in transit in one step.'],
+        ['Return', 'Count what came back: sold, full, empty, defective. Anything not accounted for is saved as missing, and needs a note.'],
+      ],
     },
     mypart: {
-      title: 'A microproject that kept growing.',
+      title: 'The backend and API.',
       paras: [
-        'It started as a microproject for DBMS and turned into a pretty big project.',
-        { lead: 'The hardest part:', text: 'the database. I couldn’t work out how to install Oracle on my machine.' },
-        { lead: 'What I’d change:', text: 'nothing. I’m happy with it as it is.' },
+        'I was in charge of the backend and the API. The codebase began as a zip from my teammate Aaron George. I hardened it, then rebuilt the screens and the server around single-form workflows, moved it to Oracle, and added the driver’s side: accepting a load, and recording the return of their own vehicle.',
+        'Aaron was the one talking to the client, so what they needed and what simple had to mean for their staff came through him. He wrote the first frontend, the early driver load-acceptance work and the first Render deployment. Later he prepared the Oracle rebuild for deployment: the CI checks against an isolated Oracle database, the rehearsed stock import and the reviewed cutover from the old system. I also ran the written test of the live site and turned its findings into the next round of fixes.',
       ],
     },
     decisions: {
-      title: 'Put the rules where they can’t be skipped.',
+      title: 'Simple on the screen, strict underneath.',
       items: [
-        ['Run Oracle in a container instead of installing it', 'I couldn’t get a normal Oracle install working, so I used the Oracle 23ai container. It’s the decision I’m proudest of: one docker compose up gives anyone the same database, with no install fight.'],
-        ['Put the rules in the database', 'Triggers, constraints and row locks enforce FEFO and block bad sales, so the rules hold no matter which client calls the API.'],
+        ['Replace the clever version with a simple one', 'The first version had approvals for corrections and opening stock, operating-day rules and more states than anyone asked for. The client said simple, so the rebuild went back to one form per event and removed the rest.'],
+        ['Never delete: undo, with a reason', 'A wrong entry is undone by an administrator, who must give a reason. The original stays visible, struck through, with who undid it and why. Stock can never go below zero, and a return can never be more than what left.'],
+        ['Set stock aside at assignment, move it when the vehicle leaves', 'Two people can’t promise the same cylinders. The home screen shows reserved and available stock separately, and every save goes through one shared lock, so two saves at the same instant cannot spend the same stock twice.'],
+        ['A role is just a list of things someone may do', 'The administrator makes roles and users in Set up. Godown staff, accounts and delivery staff start with different lists, and staff records stay separate from logins. A driver’s account sees only their own loads and cannot open anyone else’s.'],
       ],
     },
     evidence: {
       items: [
-        ['Schema', '10 tables, 4 views, 4 triggers, a stored procedure and a stored function, documented in the README.'],
-        ['Reproducible', 'One docker compose up starts the same Oracle 23ai database for anyone.'],
+        ['Tested on the live site', 'A written test of 87 scenarios: 72 run by hand, 71 passed, every defect listed with steps to repeat it. The failure, a number box rewriting what was typed, and the stock-shown-wrong and wording defects were fixed in the next release. A full test day (transfers, plant receipts, corrections, two trips, an undone sale) closed with stock matching the expected figures for every product.'],
+        ['Automated tests', '22 passing: 12 run against a real Oracle database, covering trips, stock limits, roles, simultaneous saves and driver acceptance, and 10 database-free safety checks.'],
+        ['Honest limits', 'It runs on test data; the real cutover starts from counted stock and has not happened. Cylinder photos, which the client asked for, are not in this version, and neither is the tool for counting the notes in the cashier’s box. Phone layouts were not checked on a real handset in that test.'],
       ],
-      gallery: [[pics.medExpiry, 'The expiry centre'], [pics.medSales, 'The sales ledger and its batches']],
+      gallery: [
+        [pics.gasAssign, 'Assign load: vehicle, driver, source, quantities'],
+        [pics.gasAssigned, 'A load waiting for its driver to accept'],
+        [pics.gasRoles, 'Roles in Set up, in plain language'],
+      ],
     },
-    links: [['Source on GitHub', 'https://github.com/AdrielBobby/pharma-batch-tracker', true]],
+    links: [],
+    privateNote: 'The repo is private, so there is no public link. The screenshots use synthetic demo data.',
   },
 
   thangan: {

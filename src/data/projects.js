@@ -21,11 +21,11 @@ export const projects = [
     media: [{ kind: 'main', pic: pics.calmOverview }],
   },
   {
-    slug: 'medledger',
-    name: 'MedLedger',
-    summary: 'A DBMS class microproject that grew into a pharmacy stock system. The database itself refuses to sell expired or missing stock.',
-    meta: ['Complete', 'Oracle 23ai in Docker', 'React, Node, TypeScript'],
-    media: [{ kind: 'main', pic: pics.medOverview }],
+    slug: 'bharat-gas',
+    name: 'Bharat Gas Dashboard',
+    summary: 'Cylinder stock, vehicle trips and staff sales for a gas agency, built for staff who are not comfortable with software. Every cylinder is accounted for, in the godown, on the road and back.',
+    meta: ['Client project', 'In progress', 'TypeScript, React, Oracle'],
+    media: [{ kind: 'main', pic: pics.gasOverview }],
   },
   {
     slug: 'thangan',
@@ -43,6 +43,7 @@ export const findProject = (slug) => projects.find((p) => p.slug === slug);
 // No url means the repo is not public, so the tile has no GitHub arrow.
 const GH = 'https://github.com/AdrielBobby/';
 export const otherProjects = [
+  { name: 'MedLedger', url: GH + 'pharma-batch-tracker', text: 'A DBMS class microproject that grew into a pharmacy stock system. Stock is received batch by batch and sales always take the earliest-expiring batch first. Oracle triggers, constraints and row locks make the database itself refuse to sell expired or missing stock.', stack: ['Oracle 23ai', 'Docker', 'Node.js', 'React', 'TypeScript'] },
   { name: 'Virtual SOC Lab', text: 'A virtual blue-team lab in VirtualBox: an OPNsense firewall with Suricata intrusion detection, a transparent Squid proxy and Zenarmor, plus a Wazuh SIEM collecting alerts from a Kali machine on the private network behind it. Built from a lab series, then debugged myself, from DHCP and NAT faults to why Suricata stayed silent until its rule direction matched.', stack: ['OPNsense', 'Suricata', 'Wazuh', 'VirtualBox'] },
   { name: 'Prem Predictor', url: GH + 'prem-predictor', text: 'A Premier League predictor that combines Elo, a Poisson goals model and logistic regression into win/draw/loss odds and a likely scoreline, with a local LLM explaining each pick. Predictions are frozen at the FPL deadline and later checked against real results and the bookmakers, so the record cannot be rewritten. Tracking since GW11.', stack: ['Python', 'FastAPI', 'scikit-learn', 'Ollama'] },
   { name: 'Disk Declutter', url: GH + 'Disk-Declutter', text: 'A Windows CLI that scans for unused apps, stale files, duplicates and cache junk, ranks them by how safe they are to clear, and moves your picks to the Recycle Bin from an interactive HTML report. An optional local LLM gives a second opinion.', stack: ['Python', 'Ollama', 'send2trash', 'pytest'] },

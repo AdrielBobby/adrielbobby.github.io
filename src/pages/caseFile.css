@@ -3,7 +3,7 @@
 .cf { --cf-ac: var(--green-on-dark); --cf-card: var(--graphite-800); --line: #2e3532; padding-top: 72px; min-height: 100vh; min-height: 100svh; }
 .cf[data-case='thaalam'] { --cf-ac: #cea354; }
 .cf[data-case='calm-cockpit'] { --cf-ac: #f38c58; }
-.cf[data-case='medledger'] { --cf-ac: #5cc19c; }
+.cf[data-case='bharat-gas'] { --cf-ac: #58c4d4; }
 .cf[data-case='thangan'] { --cf-ac: #78abfe; }
 .cf a { color: var(--ink); }
 .cf :focus-visible { outline-color: var(--cf-ac); }

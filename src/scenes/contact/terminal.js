@@ -9,7 +9,7 @@ const LINKEDIN = 'linkedin.com/in/adrielbobby';
 const TINKER = '@adriel_bobby';
 const FORMSPREE = 'https://formspree.io/f/mdavbvzg';
 const RESUME = '/Resume.pdf';
-const CASE_FILES = ['thaalam', 'calm-cockpit', 'medledger', 'thangan'];
+const CASE_FILES = ['thaalam', 'calm-cockpit', 'bharat-gas', 'thangan'];
 const HELP = [
   'help      this list',
   'email     my address',
